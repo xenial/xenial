@@ -1,5 +1,3 @@
-### s(t)ackwarrior
-
 [viha.sh](https://viha.sh) · [llm-id.sh](https://llm-id.sh) · [Discord](https://discord.gg/viha)
 
 #### OpenCode plugins
